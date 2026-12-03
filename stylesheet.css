@@ -1,0 +1,33 @@
+.card {
+    margin-inline: auto;
+    max-width: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    text-align: center;
+}
+
+.card-text {
+    font-size: 30px;
+}
+
+.card-title {
+    font-size: 45px;
+}
+
+img {
+    border: 5px solid black;
+    border-radius: 100px;
+}
+
+/*AI Prompts used to help with some styling:
+
+I'm using Bootstrap 5 to design a site. I have 2 columns setup in my HTML, and I have a card on the left side. I want that card to center with the column. Currently, it's positioned as far left as possible.
+
+*/
+
